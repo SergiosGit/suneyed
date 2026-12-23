@@ -31,9 +31,9 @@
 <div class="page-content">
 
 <h1>Privacy Policy</h1>
-<p class="meta">SunEyed &mdash; Last updated: December 22, 2026</p>
+<p class="meta">SunEyed &mdash; Last updated: December 23, 2026</p>
 
-<p>SunEyed ("the app", "we", "our") is a solar savings calculator for iOS. This policy explains what information is collected, how it is used, and your choices.</p>
+<p>SunEyed ("the app", "we", "our") is a solar savings calculator for iPhone and Android. This policy explains what information is collected, how it is used, and your choices.</p>
 
 <h2>1. Information We Collect</h2>
 
@@ -45,15 +45,15 @@
     <li>Solar panel configuration (count, roof slope, orientation)</li>
     <li>Installation cost estimate</li>
 </ul>
-<p>This information is stored <strong>locally on your device only</strong> using Apple's SwiftData framework. It is never transmitted to our servers.</p>
+<p>This information is stored <strong>locally on your device only</strong> (on iPhone with Apple's SwiftData framework, on Android in the app's own database). It is never transmitted to our servers.</p>
 
 <h2>1.2 Location</h2>
 <p>The app uses your location &mdash; from your device, a place search, or coordinates you type &mdash; to look up solar radiation and temperature for your area from data built into the app. The calculations themselves run on your device.</p>
 <p><strong>Place search and place names.</strong> If you search for a place or address, the text you type is sent to Apple's map search service (on Android, the device's geocoding service, usually Google's) to find matching places. To show a name for your location (for example &ldquo;Madison, Wisconsin, United States&rdquo;), the app also sends the location's coordinates to the same service. These requests go directly from your device to Apple or Google, not to our servers, and do not include your SunEyed identifier. Without an internet connection the app shows coordinates instead, and you can always type coordinates yourself.</p>
-<p>Your most recent latitude and longitude coordinates are stored in our cloud database (Firebase Firestore) to help us understand where the app is being used geographically. No location history is retained — only the last known position.</p>
+<p><strong>iPhone app only:</strong> your most recent latitude and longitude coordinates are stored in our cloud database (Firebase Firestore) to help us understand where the app is being used geographically. No location history is retained — only the last known position. The Android app does not send your location to us.</p>
 
 <h2>1.3 Usage data</h2>
-<p>Each time you open the app, we record:</p>
+<p>Each time you open the iPhone app, we record:</p>
 <ul>
     <li>An anonymous device identifier (a random UUID generated at first launch — no name, email, or Apple ID is associated with it)</li>
     <li>The number of app sessions</li>
@@ -63,12 +63,13 @@
     <li>Timestamp of last activity</li>
 </ul>
 <p>This data is stored in Firebase Firestore and is used to understand usage patterns and detect potential misuse of the free tier.</p>
+<p>The Android app records none of this: it has no usage statistics or analytics.</p>
 
 <h2>1.4 Camera</h2>
 <p>The app can optionally use the rear camera to help you trace obstruction skylines (trees, chimneys) on a sun path chart. <strong>The camera feed is never recorded, saved, or transmitted.</strong> It is displayed live on your screen only while you are actively using the obstruction mapping feature.</p>
 
 <h2>1.5 Crash reports</h2>
-<p>If the app crashes, Firebase Crashlytics automatically collects a crash report including the device model, iOS version, and the app state at the time of the crash. No personal information is included in crash reports.</p>
+<p>If the iPhone app crashes, Firebase Crashlytics automatically collects a crash report including the device model, iOS version, and the app state at the time of the crash. No personal information is included in crash reports. The Android app does not send crash reports.</p>
 
 <h2>2. How We Use Your Information</h2>
 <ul>
@@ -77,12 +78,13 @@
     <li><strong>Abuse detection</strong> — the number of distinct locations is used to detect whether the free personal tier is being used for commercial purposes.</li>
     <li><strong>Crash diagnostics</strong> — crash reports help us identify and fix bugs.</li>
 </ul>
+<p>Usage analytics, abuse detection and crash diagnostics apply to the iPhone app only.</p>
 <p>We do not sell your data. We do not use your data for advertising.</p>
 
 <h2>3. Third-Party Services</h2>
 <p>The app uses the following third-party services, each with their own privacy policies:</p>
 <ul>
-    <li><strong>Google Firebase (Firestore, Analytics, Crashlytics)</strong> — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
+    <li><strong>Google Firebase (Firestore, Analytics, Crashlytics; iPhone app only)</strong> — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></li>
     <li><strong>Apple Maps services (place search and place names on iPhone)</strong> — <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">apple.com/legal/privacy</a></li>
     <li><strong>Google geocoding (place search and place names on Android)</strong> — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
 </ul>
@@ -90,10 +92,10 @@
 
 <h2>4. Data Retention</h2>
 <p>Your analysis data (electricity usage, panel configuration) remains on your device and is deleted when you uninstall the app.</p>
-<p>Your anonymous usage record in Firebase is retained for as long as necessary to provide the service. You may request deletion at any time by contacting us (see Section 6).</p>
+<p>Your anonymous usage record in Firebase (iPhone app) is retained for as long as necessary to provide the service. You may request deletion at any time by contacting us (see Section 6).</p>
 
 <h2>5. Children's Privacy</h2>
-<p>SunEyed is rated 4+ and does not knowingly collect any information from children under the age of 13.</p>
+<p>SunEyed is rated 4+ on the App Store and does not knowingly collect any information from children under the age of 13.</p>
 
 <h2>6. Your Rights &amp; Contact</h2>
 <p>You may request access to, correction of, or deletion of any personal data we hold by contacting us at:</p>
